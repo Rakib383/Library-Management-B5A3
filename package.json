@@ -1,0 +1,22 @@
+{
+  "name": "library-management-b5a3",
+  "version": "1.0.0",
+  "description": "backend of library-management-b5a3",
+  "license": "ISC",
+  "author": "rakib",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsnd --respawn src/server.ts",
+    "build":"tsc"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "ts-node-dev": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
