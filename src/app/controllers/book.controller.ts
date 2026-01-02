@@ -87,6 +87,29 @@ res.send({
 })
 
 
+booksRouter.delete("/:bookId", async (req:Request,res:Response) => {
+
+    const result = await Book.findByIdAndDelete(req.params.bookId)
+
+    if(!result) {
+        return res.status(404).json({
+            success:false,
+            message:"book not found",
+            data:null
+        })
+    }
+
+    res.status(200).json({
+        success:true,
+        message:"Book deleted successfully",
+        data:null
+    })
+
+})
+
+
+
+
 
 
 
